@@ -1,0 +1,12 @@
+
+# Ignore raw EMG recordings
+EMG_data/open/*.npy
+EMG_data/fist/*.npy
+
+# Ignore generated datasets
+X.npy
+y.npy
+
+# Python cache
+__pycache__/
+*.pyc
